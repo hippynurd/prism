@@ -325,6 +325,7 @@ The tone matters too:
 
 - [Why PRISM Exists](docs/philosophy.md)
 - [Iris Personalities](docs/personalities.md)
+- [Roadmap](docs/roadmap.md)
 
 ## Status
 
@@ -339,6 +340,7 @@ The tone matters too:
 | Setup backend integration | In progress | UI reports backend not detected, fix pending |
 | Native service installers | In progress | Scripts written, need hardening |
 | GitHub publication | In progress | README and docs underway |
+| Roadmap | Drafted | Home server first, then kiosk, then group. See [docs/roadmap.md](docs/roadmap.md) |
 
 ## Author
 
